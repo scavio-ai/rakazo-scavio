@@ -1,0 +1,178 @@
+{
+  "_comment": "One Rakazo skill per category. Platforms are naming.json `platform` values from ../scavio-skills. Scope (owner 2026-12-03): Google, US retail, TikTok/YouTube, real estate. Unstable platforms (Instagram, Facebook, Pinterest, Threads, X, Twitch, LinkedIn and TikTok ad libraries) stay out. Each skill's references must stay under Rakazo's 40 files / 400,000 bytes.",
+  "skills": [
+    {
+      "name": "google-search-and-web-data",
+      "title": "Google Search and Web Data",
+      "description": "Live Google data as structured JSON through Scavio: web search results, AI Mode answers, Maps places and reviews, News, Trends, Shopping offers, Flights, Hotels, Play Store apps and the Ads Transparency Center, plus any web page as Markdown or a screenshot and whole-site crawls. Use when the user wants current search results, local businesses, prices across stores, flight or hotel prices, app details, a competitor's ads, or the text of a page or site.",
+      "platforms": [
+        "Google Search",
+        "Google AI Mode",
+        "Google Maps",
+        "Google News",
+        "Google Trends",
+        "Google Shopping",
+        "Google Flights",
+        "Google Hotels",
+        "Google Play",
+        "Google Ads Transparency",
+        "URL to Markdown",
+        "Website Crawler",
+        "Website Screenshot"
+      ]
+    },
+    {
+      "name": "tiktok-and-youtube-data",
+      "title": "TikTok, TikTok Shop and YouTube Data",
+      "description": "Public TikTok, TikTok Shop and YouTube data as structured JSON through Scavio: video and user search, profiles, posts, comments, hashtags, sounds and trending; TikTok Shop products, prices, reviews and shops; YouTube videos, channels, Shorts, comments and transcripts. Use when the user wants creator stats, video performance, comments, transcripts or TikTok Shop product data.",
+      "platforms": [
+        "TikTok",
+        "TikTok Shop",
+        "YouTube"
+      ]
+    },
+    {
+      "name": "us-marketplace-and-big-box-prices",
+      "title": "US Marketplaces and Big-Box Retail Data",
+      "description": "Product search, prices, stock, offers and reviews from Amazon, Walmart, Target, Costco, Sam's Club, BJ's, eBay, Etsy, Best Buy, Newegg, Micro Center, QVC/HSN and Instacart as structured JSON through Scavio. Use when the user wants a product's current price or availability, a price comparison across these stores, seller offers, or reviews.",
+      "platforms": [
+        "Amazon",
+        "Walmart",
+        "Target",
+        "Costco",
+        "Sam's Club",
+        "BJ's Wholesale Club",
+        "eBay",
+        "Etsy",
+        "Best Buy",
+        "Newegg",
+        "Micro Center",
+        "QVC + HSN",
+        "Instacart"
+      ]
+    },
+    {
+      "name": "us-grocery-pharmacy-and-pet-prices",
+      "title": "US Grocery, Pharmacy, Dollar Store and Pet Retail Data",
+      "description": "Prices, sales, stock and product details from Kroger, H-E-B, ALDI, Whole Foods Market, Publix, Meijer, Walgreens, CVS, Spec's, Dollar General, Dollar Tree, Chewy, PetSmart and Petco as structured JSON through Scavio. Use when the user wants grocery or pharmacy prices at a store, weekly deals, store locations or pet supply prices.",
+      "platforms": [
+        "Kroger",
+        "HEB",
+        "ALDI",
+        "Whole Foods Market",
+        "Publix",
+        "Meijer",
+        "Walgreens",
+        "CVS",
+        "Spec's",
+        "Dollar General",
+        "Dollar Tree",
+        "Chewy",
+        "PetSmart",
+        "Petco"
+      ]
+    },
+    {
+      "name": "us-home-and-hardware-prices",
+      "title": "US Home, Hardware and Office Retail Data",
+      "description": "Prices, store stock and product details from Home Depot, Lowe's, Menards, Ace Hardware, Tractor Supply, Harbor Freight, Wayfair, Williams-Sonoma, Ashley Furniture, Bed Bath & Beyond and Staples as structured JSON through Scavio. Use when the user wants a tool, appliance, furniture or office supply price, stock at a nearby store, or a comparison across these retailers.",
+      "platforms": [
+        "Home Depot",
+        "Lowe's",
+        "Menards",
+        "Ace Hardware",
+        "Tractor Supply",
+        "Harbor Freight",
+        "Wayfair",
+        "Williams-Sonoma",
+        "Ashley Furniture",
+        "Bed Bath & Beyond",
+        "Staples"
+      ]
+    },
+    {
+      "name": "us-department-store-and-apparel-prices",
+      "title": "US Department Store and Apparel Data",
+      "description": "Product search, prices, sale prices, sizes, stock and reviews from Macy's, Kohl's, JCPenney, Nordstrom, Nordstrom Rack, Saks Fifth Avenue, Belk and Gap Inc. (Gap, Old Navy, Banana Republic, Athleta) as structured JSON through Scavio. Use when the user wants clothing or home goods prices, size availability or a comparison across these stores.",
+      "platforms": [
+        "Macy's",
+        "Kohl's",
+        "JCPenney",
+        "Nordstrom",
+        "Nordstrom Rack",
+        "Saks Fifth Avenue",
+        "Belk",
+        "Gap Inc."
+      ]
+    },
+    {
+      "name": "us-beauty-sports-and-specialty-prices",
+      "title": "US Beauty, Sporting Goods and Specialty Retail Data",
+      "description": "Prices, stock and product details from Sephora, Ulta Beauty, Sally Beauty, Bath & Body Works, Dick's Sporting Goods, Academy Sports + Outdoors, Foot Locker, REI, Michaels and Barnes & Noble as structured JSON through Scavio. Use when the user wants beauty, sneaker, outdoor gear, craft or book prices, store stock or a comparison across these stores.",
+      "platforms": [
+        "Sephora",
+        "Ulta Beauty",
+        "Sally Beauty",
+        "Bath & Body Works",
+        "Dick's Sporting Goods",
+        "Academy Sports + Outdoors",
+        "Foot Locker",
+        "REI",
+        "Michaels",
+        "Barnes & Noble"
+      ]
+    },
+    {
+      "name": "us-auto-parts-and-tire-prices",
+      "title": "US Auto Parts and Tire Data",
+      "description": "Part and tire search, vehicle fitment, prices and store stock from AutoZone, O'Reilly Auto Parts and Discount Tire as structured JSON through Scavio. Use when the user wants the price of a part or tire for a vehicle, whether a store has it, or a comparison across these retailers.",
+      "platforms": [
+        "AutoZone",
+        "O'Reilly Auto Parts",
+        "Discount Tire"
+      ]
+    },
+    {
+      "name": "us-resale-marketplace-data",
+      "title": "US Resale Marketplace Data",
+      "description": "Listings, prices, sold items and seller closets from Mercari, Poshmark, OfferUp and thredUP as structured JSON through Scavio. Use when the user wants what a used item sells for, active listings, sold comps or a seller's inventory.",
+      "platforms": [
+        "Mercari",
+        "Poshmark",
+        "OfferUp",
+        "thredUP"
+      ]
+    },
+    {
+      "name": "homes-for-sale-data",
+      "title": "Homes for Sale and Property Data",
+      "description": "Property search, listing details, prices, price history and agent profiles from Zillow, Redfin, Realtor.com, Trulia, Movoto, Compass, Lennar, StreetEasy and Rightmove (UK) as structured JSON through Scavio. Use when the user wants homes for sale in an area, a property's details or estimate, recently sold homes or new-construction homes.",
+      "platforms": [
+        "Zillow",
+        "Redfin",
+        "Realtor.com",
+        "Trulia",
+        "Movoto",
+        "Compass",
+        "Lennar",
+        "StreetEasy",
+        "Rightmove"
+      ]
+    },
+    {
+      "name": "rentals-and-self-storage-data",
+      "title": "Rentals, Self-Storage and Moving Data",
+      "description": "Apartment and rental listings with rents and floor plans from Apartment List, HotPads, Rent.com, RentCafe and AffordableHousing.com, plus self-storage unit prices from Extra Space Storage and Public Storage and U-Haul truck rental rates, as structured JSON through Scavio. Use when the user wants rentals in an area, a building's floor plans and rents, or storage and moving prices.",
+      "platforms": [
+        "Apartment List",
+        "HotPads",
+        "Rent.com",
+        "RentCafe",
+        "AffordableHousing.com",
+        "Extra Space Storage",
+        "Public Storage",
+        "U-Haul"
+      ]
+    }
+  ]
+}

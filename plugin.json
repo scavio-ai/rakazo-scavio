@@ -1,0 +1,29 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.1.0/plugin.schema.json",
+  "name": "scavio",
+  "version": "1.0.0",
+  "description": "Live web data for your bots: Google search, Maps and Shopping, prices and stock at US retailers, TikTok and YouTube, and real estate listings, as structured JSON through one Scavio API key. 11 skills, 96 platforms.",
+  "author": {
+    "name": "Scavio LLC",
+    "email": "hello@scavio.dev",
+    "url": "https://scavio.dev"
+  },
+  "homepage": "https://scavio.dev/?utm_source=rakazo&utm_medium=plugin&utm_campaign=plugin-manifest",
+  "repository": "https://github.com/scavio-ai/rakazo-scavio",
+  "license": "MIT",
+  "keywords": [
+    "scavio",
+    "web-search",
+    "google-search",
+    "serp",
+    "web-scraping",
+    "price-tracking",
+    "ecommerce",
+    "amazon",
+    "walmart",
+    "tiktok",
+    "youtube",
+    "real-estate",
+    "zillow"
+  ]
+}
